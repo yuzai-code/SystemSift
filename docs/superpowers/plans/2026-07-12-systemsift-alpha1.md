@@ -53,7 +53,7 @@ installer/diagnostics.ps1               Read-only compatibility report
 - Create: `rust-toolchain.toml`
 - Create: `rustfmt.toml`
 - Create: `deny.toml`
-- Create: `.gitignore`
+- Modify: `.gitignore`
 - Create: `LICENSE`
 - Create: `README.md`
 - Create: `ATTRIBUTION.md`
@@ -161,6 +161,7 @@ wildcards = "deny"
 Create `.gitignore` with these exact entries:
 
 ```gitignore
+/.worktrees/
 /target/
 /apps/desktop/ui/node_modules/
 /apps/desktop/ui/dist/
